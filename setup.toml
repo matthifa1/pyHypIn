@@ -1,0 +1,16 @@
+asset = "BTC"
+timeframes = ["1m", "5m", "15m", "1h", "4h"]
+candle_count = 200
+candle_mode = "live"  # "live" includes the forming candle; "closed" excludes it
+
+[bollinger]
+period = 20
+deviations = 2.0
+
+[macd]
+fast = 12
+slow = 26
+signal = 9
+
+[rsi]
+period = 14

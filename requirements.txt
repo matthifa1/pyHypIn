@@ -1,0 +1,2 @@
+rich>=14,<15
+websocket-client>=1.8,<2
